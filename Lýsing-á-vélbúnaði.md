@@ -56,3 +56,56 @@
 (12) Short Conveyor-belt Inserts
 (10) Medium Conveyor-belt Inserts
 (10) Tall Conveyor-belt Inserts
+
+## Structure
+
+Channels
+(3) 2x2x2x20 Aluminum U-Channels
+(2) 1x2x1x15 Aluminum C-Channels
+(4) 1x2x1x25 Aluminum C-Channels
+(6) 1x2x1x35 Aluminum C-Channels
+
+Angles
+(2) 2x2x14x20 Aluminum Angles
+(4) 2x2x25 Aluminum Angles
+(2) 1x1x35 Aluminum Angles
+
+#### Plates
+(4) 5x25 Aluminum Plates
+
+#### Gussets
+(4) 90-Degree Gussets
+
+#### Bearings & Shaft Hardware
+(25) Flat Bearing
+(1) Pillow Block Bearing
+(8) Drive Shaft Bar Locks
+(23) Rubber Shaft Collar
+(32) Shaft Collars
+(6) 0x2 Connector Pin
+(28) 1/8" Spacer
+(20) 1/4" Spacers
+(14) 3/8" Spacer
+(13) 1/2" Spacer
+(2) 7/8" Spacer
+#### Screws
+(25) #8-32 x 1/4" Locking Star Drive Screws
+(29) #8-32 x 1/2" Locking Star Drive Screws
+(4) #8-32 x 1.500" Locking Star Drive Screws
+(50) #8-32 x 3/8" Star Drive Screws
+(25) #8-32 x 1/2" Star Drive Screws
+(27) #8-32 x 1.000" Star Drive Screws
+
+#### Nuts & Connectors
+(30) #8-32 Hex Nuts
+(200) #8-32 Nylock Nuts
+(35) 1-Post Hex Nut Retainer w/ Flat Bearings
+(25) 1-Post Hex Nut Retainers
+(27) 4-Post Hex Nut Retainers
+
+
+#### Standoffs
+(10) 1/2" Standoffs
+(8) 1" Standoffs
+(6) 2" Standoffs
+(4) 3" Standoffs
