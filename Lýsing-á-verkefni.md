@@ -2,7 +2,7 @@
 
 Ég ætla að gera Vélmenni sem er með turntable arm.
 
-Hann á að geta elt línu og flokkað eftir litum.
+Hann á að geta elt línu og flokkað eftir litum. Hann á að hafa Sonar.
 Það á líka að vera hægt að stjórna honum með fjarstýringu (motion og tökkum).
 
 Verkefnið verður í C++
