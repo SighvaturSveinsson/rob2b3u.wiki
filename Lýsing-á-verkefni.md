@@ -1,4 +1,11 @@
 ## Inngangur
+
+Ég ætla að gera Vélmenni sem er með turntable arm.
+
+Hann á að geta elt línu og flokkað eftir litum.
+Það á líka að vera hægt að stjórna honum með fjarstýringu (motion og tökkum).
+
+Verkefnið verður í C++
 Hér skal gera lýsingu á verkefninu þ.e hvað,  hvernig og  hvaða forritunarmál, fyrir hverja og hvaða notagildi verkefnið hefur. 
 Minnst 500 orð. Notagildi skiptir miklumáli, reynið að sjá fyrir ykkur hverjir geti notað vélmennið ykkar og í hvaða tilgangi.  
 Þá kemur í ljós að 500 orð er frekar lítið :-) Hér er gott að byrja á því að lesa til um Arduino,Rasberry PI, V5 EDR eða VEX EDR en allt hjá þeim er open-sourse eða næstum því :-(
