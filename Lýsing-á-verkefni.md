@@ -1,11 +1,13 @@
 ## Inngangur
 
-Ég ætla að gera Vélmenni sem er með turntable arm.
 
-Hann á að geta elt línu og flokkað eftir litum. Hann á að hafa Sonar.
-Það á líka að vera hægt að stjórna honum með fjarstýringu (motion og tökkum).
+Vélmennið hefur arm sem er ofan á turntable sem gerir honum kleift að taka hluti þar sem önnnur vélmenni ná ekki til eins og til dæmis beint fyrir ofan sig eða úti í horni.
+Hann á að geta elt línu og flokkað hluti eftir litum eins og t.d bolta. Vélmennið getur líka rúllað bolta áfram. Hann á að hafa Sonar sensor.
+Það á líka að vera hægt að stjórna honum með fjarstýringu (motion control og tökkum).
 
-Verkefnið verður í C++
+Verkefnið verður í C++ og notar hluti úr V5 og gamla Vex.
+Það væri hægt að nota vélmennið í að t.d flokka einhverja hulti sem er í kringum það án þess að þurfa að snúa sér til að ná til hlutanna.
+
 Hér skal gera lýsingu á verkefninu þ.e hvað,  hvernig og  hvaða forritunarmál, fyrir hverja og hvaða notagildi verkefnið hefur. 
 Minnst 500 orð. Notagildi skiptir miklumáli, reynið að sjá fyrir ykkur hverjir geti notað vélmennið ykkar og í hvaða tilgangi.  
 Þá kemur í ljós að 500 orð er frekar lítið :-) Hér er gott að byrja á því að lesa til um Arduino,Rasberry PI, V5 EDR eða VEX EDR en allt hjá þeim er open-sourse eða næstum því :-(
