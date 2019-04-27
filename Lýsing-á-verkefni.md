@@ -1,4 +1,4 @@
-## Inngangur
+## Lýsing
 
 
 Vélmennið hefur arm sem er ofan á turntable sem gerir honum kleift að taka hluti án þess að þurfa að snúa sér til að ná til hlutanna eða þar sem önnnur vélmenni ná ekki til eins og t.d í horni.
