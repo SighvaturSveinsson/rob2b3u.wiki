@@ -23,16 +23,6 @@
 |                  |                | (16) Free Spinning Gear Inserts |      | (140) High Strength Chain Links |                 |
 |                  |                |  |      | (20) Chain Attachment Links |                 |
 
-
-
-
-#### Tank Tread & Inserts
-(25) Tank Tread Traction Links
-(30) Conveyor-belt Base Links
-(12) Short Conveyor-belt Inserts
-(10) Medium Conveyor-belt Inserts
-(10) Tall Conveyor-belt Inserts
-
 ## Structure
 
 #### Channels
