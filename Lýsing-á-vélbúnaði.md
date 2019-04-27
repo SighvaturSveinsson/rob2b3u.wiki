@@ -12,13 +12,19 @@
 |(2) Bumper Switch v2|
 
 ## Motions
-#### Assemblies
-(1) V5 Claw Assembly
 
-#### Wheels
-(4) 2.75" Wheels
-(2) 4" Omni Wheel
-(2) 4" Wheel
+| Assemblies       | Wheels            | Gears                       | Shafts         | Sprockets & Chain               |
+|------------------|-------------------|-----------------------------|----------------|---------------------------------|
+|(1) V5 Claw Assembly| (4) 2.75" Wheels| (5) 12T Metal Pinion    | (4) 2" Shafts  |(4) 6T High Strength Sprockets  |
+|                  | (2) 4" Omni Wheel | (4) 36T High Strength Gears | (6) 3" Shafts  | (2) 12T High Strength Sprockets |
+|                  | (2) 4" Wheel      | (4) 60T High Strength Gears | (1) 3.5" Shaft | (2) 18T High Strength Sprockets |
+|                  | (2) 4" Wheel      | (4) 84T High Strength Gears | (5) 4" Shafts | (2) 24T High Strength Sprockets |
+|                  |           | (26) High Strength Gear Shaft Insert | (4) 12" Shafts | (2) 30T High Strength Sprockets |
+|                  |                | (16) Free Spinning Gear Inserts |      | (140) High Strength Chain Links |
+|                  |                | (16) Free Spinning Gear Inserts |      | (20) Chain Attachment Links |
+
+
+
 
 #### Gears
 (5) 12T Metal Pinion
