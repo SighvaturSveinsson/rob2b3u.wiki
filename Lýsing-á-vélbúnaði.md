@@ -13,42 +13,18 @@
 
 ## Motions
 
-| Assemblies       | Wheels            | Gears                       | Shafts         | Sprockets & Chain               |
-|------------------|-------------------|-----------------------------|----------------|---------------------------------|
-|(1) V5 Claw Assembly| (4) 2.75" Wheels| (5) 12T Metal Pinion    | (4) 2" Shafts  |(4) 6T High Strength Sprockets  |
-|                  | (2) 4" Omni Wheel | (4) 36T High Strength Gears | (6) 3" Shafts  | (2) 12T High Strength Sprockets |
-|                  | (2) 4" Wheel      | (4) 60T High Strength Gears | (1) 3.5" Shaft | (2) 18T High Strength Sprockets |
-|                  | (2) 4" Wheel      | (4) 84T High Strength Gears | (5) 4" Shafts | (2) 24T High Strength Sprockets |
-|                  |           | (26) High Strength Gear Shaft Insert | (4) 12" Shafts | (2) 30T High Strength Sprockets |
-|                  |                | (16) Free Spinning Gear Inserts |      | (140) High Strength Chain Links |
-|                  |                | (16) Free Spinning Gear Inserts |      | (20) Chain Attachment Links |
+| Assemblies       | Wheels            | Gears              | Shafts         | Sprockets & Chain | Tank Tread & Inserts|
+|------------------|-------------------|-------------------|----------------|--------------------|------------------|
+|(1) V5 Claw Assembly|(4) 2.75" Wheels|(5) 12T Metal Pinion|(4) 2" Shafts|(4) 6T High Strength Sprockets|(25) Tank Tread Traction Links|
+|                  | (2) 4" Omni Wheel | (4) 36T High Strength Gears | (6) 3" Shafts  | (2) 12T High Strength Sprockets |(30) Conveyor-belt Base Links|
+|                  | (2) 4" Wheel      | (4) 60T High Strength Gears | (1) 3.5" Shaft | (2) 18T High Strength Sprockets |(12) Short Conveyor-belt Inserts|
+|                  | (2) 4" Wheel      | (4) 84T High Strength Gears | (5) 4" Shafts | (2) 24T High Strength Sprockets |(10) Medium Conveyor-belt Inserts|
+|                  |           | (26) High Strength Gear Shaft Insert | (4) 12" Shafts | (2) 30T High Strength Sprockets |(10) Tall Conveyor-belt Inserts|
+|                  |                | (16) Free Spinning Gear Inserts |      | (140) High Strength Chain Links |                 |
+|                  |                |  |      | (20) Chain Attachment Links |                 |
 
 
 
-
-#### Gears
-(5) 12T Metal Pinion
-(4) 36T High Strength Gears
-(4) 60T High Strength Gears
-(5) 84T High Strength Gears
-(5) 12T Metal Pinion Insert
-(26) High Strength Gear Shaft Insert
-(16) Free Spinning Gear Inserts
-
-#### Shafts
-(4) 2" Shafts
-(6) 3" Shafts
-(1) 3.5" Shaft
-(5) 4" Shafts
-(4) 12" Shafts
-#### Sprockets & Chain
-(4) 6T High Strength Sprockets
-(2) 12T High Strength Sprockets
-(2) 18T High Strength Sprockets
-(2) 24T High Strength Sprockets
-(2) 30T High Strength Sprockets
-(140) High Strength Chain Links
-(20) Chain Attachment Links
 
 #### Tank Tread & Inserts
 (25) Tank Tread Traction Links
