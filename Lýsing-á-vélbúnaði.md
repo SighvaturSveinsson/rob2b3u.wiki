@@ -24,7 +24,19 @@
 |                  |                |  |      | (20) Chain Attachment Links |                 |
 
 ## Structure
-
+| Channels                         | Angles                        | Plates                   | Gussets               | Bearings & Shaft Hardware | Screws                                                                    | Nuts & Connectors                             | Standoffs           |
+|----------------------------------|-------------------------------|--------------------------|-----------------------|---------------------------|---------------------------------------------------------------------------|-----------------------------------------------|---------------------|
+| (3) 2x2x2x20 Aluminum U-Channels | (2) 2x2x14x20 Aluminum Angles | (4) 5x25 Aluminum Plates | (4) 90-Degree Gussets | (25) Flat Bearing         | (25) #8-32 x 1/4" Locking Star Drive Screws                               | (30) #8-32 Hex Nuts                           | (10) 1/2" Standoffs |
+| (2) 1x2x1x15 Aluminum C-Channels | (4) 2x2x25 Aluminum Angles    |                          |                       | (1) Pillow Block Bearing  | (29) #8-32 x 1/2" Locking Star Drive Screws                               | (200) #8-32 Nylock Nuts                       | (8) 1" Standoffs    |
+| (4) 1x2x1x25 Aluminum C-Channels | (2) 1x1x35 Aluminum Angles    |                          |                       | (8) Drive Shaft Bar Locks | (4) #8-32 x 1.500" Locking Star Drive Screws                              | (35) 1-Post Hex Nut Retainer w/ Flat Bearings | (6) 2" Standoffs    |
+| (6) 1x2x1x35 Aluminum C-Channels |                               |                          |                       | (23) Rubber Shaft Collar  | (50) #8-32 x 3/8" Star Drive Screws                                       | (25) 1-Post Hex Nut Retainers                 | (4) 3" Standoffs    |
+|                                  |                               |                          |                       | (32) Shaft Collars        | (25) #8-32 x 1/2" Star Drive Screws (27) #8-32 x 1.000" Star Drive Screws | (27) 4-Post Hex Nut Retainers                 |                     |
+|                                  |                               |                          |                       | (6) 0x2 Connector Pin     |                                                                           |                                               |                     |
+|                                  |                               |                          |                       | (28) 1/8" Spacer          |                                                                           |                                               |                     |
+|                                  |                               |                          |                       | (20) 1/4" Spacers         |                                                                           |                                               |                     |
+|                                  |                               |                          |                       | (14) 3/8" Spacer          |                                                                           |                                               |                     |
+|                                  |                               |                          |                       | (13) 1/2" Spacer          |                                                                           |                                               |                     |
+|                                  |                               |                          |                       | (2) 7/8" Spacer           |                                                                           |                                               |                     |
 #### Channels
 (3) 2x2x2x20 Aluminum U-Channels
 (2) 1x2x1x15 Aluminum C-Channels
