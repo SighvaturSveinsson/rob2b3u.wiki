@@ -1,3 +1,9 @@
+| V5 Electronics     | V5 Smart Cables        | Charging Cables          |   |   |
+|--------------------|------------------------|--------------------------|---|---|
+| (1) V5 Robot Brain | (3) 300mm Smart Cables | (1) USB A to Micro Cable |   |   |
+| (1) V5 Controller  | (1) 600mm Smart Cable  |                          |   |   |
+| (1) V5 Robot Radio | (1) 900mm Smart Cable  |                          |   |   |
+
 # Vélbúnaður
 ## Electronics
 #### V5 Electronics
