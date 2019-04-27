@@ -40,9 +40,9 @@
 
 ## Tools & Accessories
 |                      |                      |                                        |                                         |                       |                        |                         |                  |                                   |
-|----------------------|----------------------|----------------------------------------|-----------------------------------------|-----------------------|------------------------|-------------------------|------------------|-----------------------------------|
-| (2) #32 Rubber Bands | (2) V5 Battery Clips | (2) V5 Brain Attachment Flanges (Long) | (2) V5 Brain Attachment Flanges (Short) | (2) Open End Wrenches | (2) T8 Star Drive Keys | (4) T15 Star Drive Keys | (50) 4" Zip Ties | (1) V5 Clawbot Instruction Manual |
-|                      |                      |                                        |                                         |                       |                        |                         |                  |                                   |
+|----------------------|----------------------|-------------------------------|-----------------------------------------|
+|(2) #32 Rubber Bands|(2) V5 Battery Clips|(2) V5 Brain Attachment Flanges (Long)|(2) V5 Brain Attachment Flanges (Short)| 
+|(2) Open End Wrenches | (2) T8 Star Drive Keys | (4) T15 Star Drive Keys | (50) 4" Zip Ties | (1) V5 Clawbot Instruction Manual |
 (2) #32 Rubber Bands
 (2) V5 Battery Clips
 (2) V5 Brain Attachment Flanges (Long)
