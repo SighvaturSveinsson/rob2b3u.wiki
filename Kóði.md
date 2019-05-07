@@ -1,4 +1,5 @@
 robot-config.h
+
 	vex::brain Brain;
 	vex::motor LeftMotor = vex::motor(vex::PORT11);
 	vex::motor RightMotor = vex::motor(vex::PORT20, true);
@@ -9,6 +10,7 @@ robot-config.h
 
 
 main.cpp
+
 	#include "robot-config.h"
 
 	/*+++++++++++++++++++++++++++++++++++++++++++++| Notes |++++++++++++++++++++++++++++++++++++++++++++++ 
