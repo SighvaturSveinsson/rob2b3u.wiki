@@ -34,13 +34,10 @@ main.cpp
 	    int armSpeedPCT = 20;
 	    int clawSpeedPCT = 20;
 
-	    //Create an infinite loop so that the program can pull remote control values every iteration.
-	    //This loop causes the program to run forever.
 	    ArmMotor.rotateTo(60,vex::rotationUnits::deg, 20, vex::velocityUnits::pct);
 	    vex::task::sleep(200);
-	    ClawMotor.rotateTo(0,vex::rotationUnits::deg, 20, vex::velocityUnits::pct);
-	    vex::task::sleep(200);
-	    TurnTableMotor.rotateTo(0,vex::rotationUnits::deg, 50, vex::velocityUnits::pct);
+	    //Create an infinite loop so that the program can pull remote control values every iteration.
+	    //This loop causes the program to run forever.
 	    while(1) {
 		//Drive Control
 		//Set the left and right motor to spin forward using the controller Axis values as the velocity value.
@@ -81,8 +78,7 @@ main.cpp
 		//Claw Control
 		if(Controller1.ButtonX.pressing()) { //If the X button is pressed...
 		    //...Spin the claw motor forward.
-		    // ClawMotor.spin(vex::directionType::fwd, clawSpeedPCT, vex::velocityUnits::pct);
-		    ClawMotor.rotateTo(20,vex::rotationUnits::deg, 20, vex::velocityUnits::pct);
+		    ClawMotor.spin(vex::directionType::fwd, clawSpeedPCT, vex::velocityUnits::pct);
 		}
 		else if(Controller1.ButtonB.pressing()) { //If the B button is pressed...
 		    //...Spin the claw motor backward.
