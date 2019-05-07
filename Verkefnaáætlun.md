@@ -1,1 +1,1 @@
-![](timarit.png)
+![](https://github.com/SighvaturSveinsson/rob2b3u/blob/master/timarit.png)
