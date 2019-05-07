@@ -14,7 +14,6 @@ Motor Port 17 TurnTableMotor V5 Smart Motor Turntable motor false
 ----------------------------------------------------------------------------------------------------*/
 
 int main() {
-
     //Display that the program has started to the screen.
     Brain.Screen.print("Tank Control Program Started");
 
